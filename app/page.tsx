@@ -12,8 +12,9 @@ import {
   ChevronLeft,
   ChevronRight,
   BarChart3,
-  Target,
-  ShieldCheck,
+  Database,
+  GraduationCap,
+  Cloud,
 } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -22,58 +23,152 @@ const PROFILE_IMAGE = "/profile.png";
 
 const profile = {
   fullName: "Lazarus Bongani Senyolo",
-  headline: "Data & Analytics Professional",
+  headline: "Data Engineer | Business Intelligence | Enterprise Analytics",
   subheadline:
-    "Python, SQL, PowerBI, forecasting, reporting, and decision support.",
+    "I build reliable data pipelines, cloud-based data solutions and enterprise analytics that turn complex information into actionable insight.",
   about:
-"I am a Data and Analytics professional with a background in econometrics, mathematics, and computer science. I hold a Bachelor of Science in Computational and Applied Mathematics and Economics, and a Bachelor of Economic Science (Honours) from the University of the Witwatersrand. I am currently in my third year of a Bachelor of Science in Computer Science at BITS Pilani, where I am strengthening my foundations in programming, data structures, algorithms, databases, and software engineering. Professionally, I work as a Manager: Data and Analytics at Wits Health Consortium (Ezintsha), where I design data models, build Power BI dashboards, and develop analytical frameworks that support financial, operational, and strategic decision-making. I focus on transforming complex datasets into clear, actionable insights for senior stakeholders.Previously, I worked at Air Traffic and Navigation Services (ATNS) as both an Econometrician and Target Generating Officer, where I developed forecasting models, conducted statistical analysis, and supported operational planning through data-driven insights. I am proficient in SQL, Python, Power BI, R, Stata, and MATLAB, with strong experience in data modelling, forecasting, and reporting automation. I bring a structured, analytical approach to problem-solving, with a strong interest in research, financial systems, and data-driven strategy.",
+    "I am a Data Engineer and analytics professional with a multidisciplinary background in Economics, Econometrics, Business Intelligence and Computer Science. My work sits at the intersection of data engineering and analytics: building dependable data pipelines, shaping data into useful models, and delivering reporting solutions that support better decisions. I began my career in aviation analytics at Air Traffic and Navigation Services, applying econometric forecasting, statistical analysis and KPI monitoring to operational planning and aviation safety. I then moved into enterprise Data and Analytics leadership at Wits Health Consortium (Ezintsha Research Centre), working across finance, clinical research, operations and reporting. In October 2026, I moved into my current Data Engineer role at Altron HealthTech, focusing on data integration, ETL/ELT development, data platforms and data quality across healthcare systems. My academic qualifications include a Bachelor of Computer Science from BITS, India; a Bachelor of Economic Science (Honours); and a Bachelor of Science in Economics, Computational and Applied Mathematics from the University of the Witwatersrand.",
   email: "bonganilazarus4@gmail.com",
-  phone: "072 175 1256",
+  phone: "+27 72 175 1256",
   location: "Johannesburg, South Africa",
 };
 
-const achievements = [
-  "Built dashboards and reporting views that improved visibility of operational and financial performance.",
-  "Developed forecasting and planning models to support budgeting and decision-making.",
-  "Automated recurring reporting workflows, reducing manual effort and improving turnaround time.",
-];
-
 const strengths = [
   {
-    title: "Performance Analytics",
+    title: "Data Engineering",
     description:
-      "Translating operational and financial data into clear management insight.",
+      "Building and orchestrating ETL/ELT workflows, integrating multiple sources and developing dependable data foundations.",
+    icon: Database,
+  },
+  {
+    title: "Enterprise Analytics",
+    description:
+      "Developing data models, semantic layers, KPI frameworks and reporting solutions for business and operational teams.",
     icon: BarChart3,
   },
   {
-    title: "Structured Problem Solving",
+    title: "Cloud Data Platforms",
     description:
-      "Using analytical thinking to break down complexity and support better decisions.",
-    icon: Target,
+      "Working with cloud data services and modern platforms to support scalable integration, storage and analytics.",
+    icon: Cloud,
+  },
+];
+
+const contributions = [
+  "Designed and maintained enterprise Power BI dashboards, semantic models and self-service analytics for financial, operational and research KPIs.",
+  "Built and optimised ETL/ELT pipelines integrating financial systems, clinical research platforms, APIs and databases.",
+  "Established data quality, validation, profiling, governance and metadata practices to improve data integrity and reporting reliability.",
+];
+
+const experience = [
+  {
+    role: "Data Engineer",
+    organisation: "Altron HealthTech",
+    period: "October 2026 – Present",
+    details: [
+      "Design, build and maintain scalable ETL/ELT data pipelines on Databricks and Azure, integrating data from multiple healthcare systems and sources.",
+      "Develop and optimise data models, warehouses and repositories supporting analytics, reporting and downstream applications.",
+      "Implement data quality, validation and monitoring processes to ensure data integrity, consistency and reliability.",
+      "Automate and orchestrate data ingestion and transformation workflows using Apache Airflow, SQL, Python and cloud-based data services.",
+      "Collaborate with product, analytics and engineering teams to translate business requirements into robust data solutions.",
+      "Apply data governance, security and version-control best practices across data engineering workflows.",
+    ],
   },
   {
-    title: "Reliable Execution",
-    description:
-      "Combining technical delivery with consistency, clarity, and stakeholder trust.",
-    icon: ShieldCheck,
+    role: "Data and Analytics Manager",
+    organisation: "Wits Health Consortium – Ezintsha Research Centre",
+    period: "September 2023 – September 2026",
+    details: [
+      "Designed and maintained enterprise Power BI dashboards and self-service analytics to monitor financial, operational and research KPIs.",
+      "Developed scalable data models, semantic layers and costing frameworks supporting budgeting, forecasting and financial governance.",
+      "Built and optimised ETL/ELT pipelines integrating financial systems, clinical research platforms, APIs and databases.",
+      "Implemented data quality, validation, profiling and governance processes to improve integrity and reporting accuracy.",
+      "Automated recurring ingestion, transformation and reporting workflows using SQL, Python, Power Query and Power Automate, significantly reducing manual effort.",
+      "Designed and maintained centralised data repositories and reporting datasets for BI and operational reporting.",
+      "Applied statistical analysis, predictive modelling and machine learning to identify trends and forecast outcomes.",
+      "Translated complex data into actionable insights and executive-level recommendations for senior leadership.",
+      "Led cross-functional data initiatives with Finance, Operations, Research and IT teams to improve data accessibility and processes.",
+      "Established data governance standards, metadata management practices and reporting frameworks to raise organisational data maturity.",
+      "Evaluated and implemented cloud-based data and analytics technologies to improve scalability and performance.",
+      "Managed delivery of analytics projects aligned with organisational objectives and measurable outcomes.",
+      "Mentored team members on data analytics, data engineering, visualisation and data management best practices.",
+    ],
+  },
+  {
+    role: "Target Generating Officer",
+    organisation: "Air Traffic and Navigation Services (ATNS)",
+    period: "April 2018 – November 2021",
+    details: [
+      "Collaborated with operational teams to analyse flight-track datasets and improve scenario simulations.",
+    ],
+  },
+  {
+    role: "Econometrician",
+    organisation: "Air Traffic and Navigation Services (ATNS)",
+    period: "",
+    details: [
+      "Analysed aviation safety datasets to support risk analysis and operational planning.",
+      "Built econometric forecasting models analysing air traffic demand and trends.",
+      "Produced monitoring and evaluation reports for executive leadership and operational units.",
+      "Developed KPI monitoring frameworks aligned with international aviation safety guidelines.",
+    ],
   },
 ];
 
 const projects = [
   {
-    title: "Executive KPI Dashboard",
+    title: "Enterprise BI & KPI Reporting",
     description:
-      "Designed reporting dashboards for operational and financial performance, helping leadership track key metrics clearly and consistently.",
+      "Designed Power BI dashboards, semantic data models and KPI frameworks to improve visibility of financial, operational and research performance.",
   },
   {
-    title: "Forecasting and Planning Models",
+    title: "Data Integration & ETL/ELT",
     description:
-      "Built forecasting models to support budgeting, planning, and better decision-making across business functions.",
+      "Developed data workflows integrating financial systems, clinical research platforms, APIs and databases, with validation and governance practices.",
   },
   {
-    title: "Reporting Automation",
+    title: "Forecasting & Costing Models",
     description:
-      "Improved efficiency by automating recurring reporting workflows and reducing manual effort.",
+      "Applied econometric and analytical methods to forecasting, budgeting, costing frameworks and performance monitoring.",
+  },
+];
+
+const expertise = [
+  {
+    category: "Data Engineering & Programming",
+    tools: "Python, SQL, ETL/ELT, Apache Airflow",
+  },
+  {
+    category: "Cloud & Data Platforms",
+    tools: "Microsoft Azure Storage, Azure SQL Database, Azure Data Factory, Azure Synapse Analytics, Azure Active Directory; AWS S3, Glue, Redshift and Athena; Databricks; Microsoft Fabric",
+  },
+  {
+    category: "Business Intelligence",
+    tools: "Power BI Desktop and Service, DAX, Power Query, Semantic Models, Dataflows",
+  },
+  {
+    category: "Data Integration & Automation",
+    tools: "Apache Airflow, Azure Data Factory, Power Automate, Microsoft Power Platform",
+  },
+  {
+    category: "Data & Productivity Tools",
+    tools: "Microsoft SQL Server, Excel (Power Query, Power Pivot, PivotTables), Copilot for Microsoft 365 / Power BI, Teams, SharePoint, Azure DevOps (Version Control)",
+  },
+];
+
+const education = [
+  {
+    qualification: "Bachelor of Computer Science",
+    institution: "Birla Institute of Technology and Science (BITS), India",
+  },
+  {
+    qualification: "Bachelor of Economic Science (Honours)",
+    institution: "University of the Witwatersrand, South Africa",
+  },
+  {
+    qualification:
+      "Bachelor of Science – Economics, Computational and Applied Mathematics",
+    institution: "University of the Witwatersrand, South Africa",
   },
 ];
 
@@ -139,7 +234,7 @@ export default function PortfolioCvWebsite() {
                   <div className="relative border border-amber-200 bg-white p-3 shadow-[0_20px_50px_rgba(120,53,15,0.18)] rounded-md">
                     <img
                       src={PROFILE_IMAGE}
-                      alt="Profile"
+                      alt="Lazarus Bongani Senyolo"
                       className="w-full rounded-sm object-cover"
                     />
                   </div>
@@ -148,11 +243,11 @@ export default function PortfolioCvWebsite() {
             </section>
 
             <section className="grid gap-5 lg:grid-cols-3">
-              {strengths.map((item, index) => {
+              {strengths.map((item) => {
                 const Icon = item.icon;
                 return (
                   <Card
-                    key={index}
+                    key={item.title}
                     className="rounded-md border-amber-200 bg-white shadow-[0_14px_35px_rgba(15,23,42,0.06)]"
                   >
                     <CardHeader>
@@ -177,77 +272,142 @@ export default function PortfolioCvWebsite() {
 
       case "About":
         return (
-          <div className="grid items-start gap-10 lg:grid-cols-[0.8fr_1.2fr]">
-            <div className="overflow-hidden rounded-md border border-amber-200 bg-white p-3 shadow-[0_20px_50px_rgba(120,53,15,0.14)]">
-              <div className="aspect-[4/5] overflow-hidden rounded-sm">
-                <img
-                  src={PROFILE_IMAGE}
-                  alt="Profile"
-                  className="h-full w-full object-cover object-center"
-                />
-              </div>
-            </div>
-            <div className="flex flex-col">
-              <SectionLabel>About</SectionLabel>
-              <h2 className="text-4xl font-bold tracking-[-0.03em] text-slate-950 md:text-5xl">
-                Analytical, structured, and decision-focused.
-              </h2>
-              <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-700">
-                {profile.about}
-              </p>
-              <div className="mt-8 grid gap-4 md:grid-cols-2">
-                <div className="rounded-md border border-amber-200 bg-white p-6 shadow-[0_12px_30px_rgba(15,23,42,0.05)]">
-                  <p className="text-sm font-semibold uppercase tracking-[0.18em] text-amber-800">
-                    Core strengths
-                  </p>
-                  <p className="mt-3 text-base leading-7 text-slate-700">
-                    Dashboarding, forecasting, reporting automation, business insight, and stakeholder-facing analytics.
-                  </p>
-                </div>
-                <div className="rounded-md border border-amber-200 bg-white p-6 shadow-[0_12px_30px_rgba(15,23,42,0.05)]">
-                  <p className="text-sm font-semibold uppercase tracking-[0.18em] text-amber-800">
-                    Working style
-                  </p>
-                  <p className="mt-3 text-base leading-7 text-slate-700">
-                    Clear communication, structured problem solving, commercial awareness, and consistent delivery.
-                  </p>
+          <div className="space-y-12">
+            <section className="grid items-start gap-10 lg:grid-cols-[0.8fr_1.2fr]">
+              <div className="overflow-hidden rounded-md border border-amber-200 bg-white p-3 shadow-[0_20px_50px_rgba(120,53,15,0.14)]">
+                <div className="aspect-[4/5] overflow-hidden rounded-sm">
+                  <img
+                    src={PROFILE_IMAGE}
+                    alt="Lazarus Bongani Senyolo"
+                    className="h-full w-full object-cover object-center"
+                  />
                 </div>
               </div>
-
-              <div className="mt-8 border-l-4 border-amber-700 pl-6">
-                <p className="text-sm font-semibold uppercase tracking-[0.18em] text-amber-800">
-                  Selected achievements
+              <div className="flex flex-col">
+                <SectionLabel>About</SectionLabel>
+                <h2 className="text-4xl font-bold tracking-[-0.03em] text-slate-950 md:text-5xl">
+                  From economic analysis to engineering data solutions.
+                </h2>
+                <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-700">
+                  {profile.about}
                 </p>
-                <div className="mt-4 space-y-4">
-                  {achievements.map((item, index) => (
-                    <div key={index} className="text-base leading-7 text-slate-700">
-                      {item}
+                <div className="mt-8 border-l-4 border-amber-700 pl-6">
+                  <p className="text-sm font-semibold uppercase tracking-[0.18em] text-amber-800">
+                    Selected contributions
+                  </p>
+                  <div className="mt-4 space-y-4">
+                    {contributions.map((item) => (
+                      <p key={item} className="text-base leading-7 text-slate-700">
+                        {item}
+                      </p>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section>
+              <SectionLabel>Career History</SectionLabel>
+              <h2 className="mb-8 text-3xl font-bold tracking-[-0.03em] text-slate-950 md:text-4xl">
+                Professional experience.
+              </h2>
+              <div className="space-y-5">
+                {experience.map((item) => (
+                  <Card
+                    key={item.role + item.organisation}
+                    className="rounded-md border-amber-200 bg-white shadow-[0_12px_30px_rgba(15,23,42,0.05)]"
+                  >
+                    <CardHeader>
+                      <div className="flex flex-col gap-2 md:flex-row md:items-start md:justify-between">
+                        <div>
+                          <CardTitle className="text-xl font-semibold text-slate-950">
+                            {item.role}
+                          </CardTitle>
+                          <p className="mt-1 text-base font-medium text-amber-800">
+                            {item.organisation}
+                          </p>
+                        </div>
+                        {item.period && (
+                          <p className="text-sm font-medium text-slate-500">
+                            {item.period}
+                          </p>
+                        )}
+                      </div>
+                    </CardHeader>
+                    <CardContent>
+                      <ul className="list-disc space-y-2 pl-5 text-base leading-7 text-slate-700">
+                        {item.details.map((detail) => (
+                          <li key={detail}>{detail}</li>
+                        ))}
+                      </ul>
+                    </CardContent>
+                  </Card>
+                ))}
+              </div>
+            </section>
+
+            <section className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+              <div>
+                <SectionLabel>Technical Expertise</SectionLabel>
+                <div className="space-y-4">
+                  {expertise.map((item) => (
+                    <div
+                      key={item.category}
+                      className="rounded-md border border-amber-200 bg-white p-5"
+                    >
+                      <h3 className="font-semibold text-slate-950">
+                        {item.category}
+                      </h3>
+                      <p className="mt-2 leading-7 text-slate-700">{item.tools}</p>
                     </div>
                   ))}
                 </div>
               </div>
-            </div>
+              <div>
+                <SectionLabel>Education</SectionLabel>
+                <div className="space-y-4">
+                  {education.map((item) => (
+                    <div
+                      key={item.qualification}
+                      className="rounded-md border border-amber-200 bg-white p-5"
+                    >
+                      <div className="flex gap-3">
+                        <GraduationCap className="mt-1 h-5 w-5 shrink-0 text-amber-800" />
+                        <div>
+                          <h3 className="font-semibold leading-6 text-slate-950">
+                            {item.qualification}
+                          </h3>
+                          <p className="mt-2 text-sm leading-6 text-slate-600">
+                            {item.institution}
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </section>
           </div>
         );
 
       case "Projects":
         return (
           <div>
-            <SectionLabel>Selected Work</SectionLabel>
+            <SectionLabel>Professional Capabilities</SectionLabel>
             <div className="mb-10 flex items-end justify-between gap-6">
               <div>
                 <h2 className="text-4xl font-bold tracking-[-0.03em] text-slate-950 md:text-5xl">
-                  Projects and capabilities.
+                  Data engineering and analytics capabilities.
                 </h2>
                 <p className="mt-4 max-w-2xl text-lg leading-8 text-slate-700">
-                  A concise view of the kinds of work I have delivered across analytics, reporting, and decision support.
+                  Core areas of work drawn from my professional experience across healthcare, finance, operations and research.
                 </p>
               </div>
             </div>
             <div className="grid gap-5 lg:grid-cols-3">
-              {projects.map((project, index) => (
+              {projects.map((project) => (
                 <Card
-                  key={index}
+                  key={project.title}
                   className="rounded-md border-amber-200 bg-white shadow-[0_18px_40px_rgba(15,23,42,0.07)] transition hover:-translate-y-1"
                 >
                   <CardHeader>
@@ -278,7 +438,7 @@ export default function PortfolioCvWebsite() {
                 Let’s connect.
               </h2>
               <p className="mt-4 max-w-2xl text-lg leading-8 text-slate-700">
-                I am open to opportunities where strong analytical thinking, reporting capability, and practical execution are valued.
+                I welcome conversations about data engineering, cloud data platforms, enterprise analytics and opportunities to build useful data solutions.
               </p>
             </div>
             <div className="rounded-md border border-amber-200 bg-white p-8 shadow-[0_20px_50px_rgba(120,53,15,0.10)]">
@@ -300,24 +460,21 @@ export default function PortfolioCvWebsite() {
                   <p className="text-sm font-semibold uppercase tracking-[0.18em] text-amber-800">
                     Social Profiles
                   </p>
-
                   <div className="space-y-3">
                     <a href="https://facebook.com/bongani.senyolo" target="_blank" rel="noopener noreferrer" className="block">
-                      <div className="flex items-center justify-between rounded-md border border-amber-200 bg-amber-50 px-4 py-3 hover:bg-amber-100 transition">
+                      <div className="flex items-center justify-between rounded-md border border-amber-200 bg-amber-50 px-4 py-3 transition hover:bg-amber-100">
                         <span className="font-medium text-amber-800">Facebook</span>
                         <ArrowRight className="h-4 w-4 text-amber-800" />
                       </div>
                     </a>
-
-                    <a href="https://www.linkedin.com/in/lazarus-bongani-senyolo-bb039914a/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B35sC2iq3ToWOV%2FEXovcPQA%3D%3D" target="_blank" rel="noopener noreferrer" className="block">
-                      <div className="flex items-center justify-between rounded-md border border-amber-200 bg-amber-50 px-4 py-3 hover:bg-amber-100 transition">
+                    <a href="https://www.linkedin.com/in/lazarus-bongani-senyolo-bb039914a/" target="_blank" rel="noopener noreferrer" className="block">
+                      <div className="flex items-center justify-between rounded-md border border-amber-200 bg-amber-50 px-4 py-3 transition hover:bg-amber-100">
                         <span className="font-medium text-amber-800">LinkedIn</span>
                         <ArrowRight className="h-4 w-4 text-amber-800" />
                       </div>
                     </a>
-
                     <a href="https://github.com/Bongz4" target="_blank" rel="noopener noreferrer" className="block">
-                      <div className="flex items-center justify-between rounded-md border border-amber-200 bg-amber-50 px-4 py-3 hover:bg-amber-100 transition">
+                      <div className="flex items-center justify-between rounded-md border border-amber-200 bg-amber-50 px-4 py-3 transition hover:bg-amber-100">
                         <span className="font-medium text-amber-800">GitHub</span>
                         <ArrowRight className="h-4 w-4 text-amber-800" />
                       </div>
@@ -396,7 +553,7 @@ export default function PortfolioCvWebsite() {
               <Button
                 onClick={nextPage}
                 disabled={page === pages.length - 1}
-                className="rounded-md bg-amber-700 text-white hover:bg-amber-800 shadow"
+                className="rounded-md bg-amber-700 text-white shadow hover:bg-amber-800"
               >
                 Next
                 <ChevronRight className="ml-2 h-4 w-4" />
