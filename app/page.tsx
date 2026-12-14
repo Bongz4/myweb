@@ -12,8 +12,6 @@ import {
   ChevronLeft,
   ChevronRight,
   BarChart3,
-  Target,
-  ShieldCheck,
   Database,
   GraduationCap,
   Cloud,
@@ -29,7 +27,7 @@ const profile = {
   subheadline:
     "I build reliable data pipelines, cloud-based data solutions and enterprise analytics that turn complex information into actionable insight.",
   about:
-    "I am a Data Engineer and analytics professional with a multidisciplinary background in Economics, Econometrics, Business Intelligence and Computer Science. My work sits at the intersection of data engineering and analytics: building dependable data pipelines, shaping data into useful models, and delivering reporting solutions that support better decisions. I began my career in aviation analytics at Air Traffic and Navigation Services, applying econometric forecasting, statistical analysis and KPI monitoring to operational planning and aviation safety. I then moved into enterprise Data and Analytics leadership at Wits Health Consortium (Ezintsha Research Centre), working across finance, clinical research, operations and reporting. In October 2026, I moved into my current Data Engineer role at Altron HealthTech, focusing on data integration, ETL/ELT development, data platforms and data quality across healthcare systems. I hold an Honours degree in Economics and a BSc in Economics, Computational and Applied Mathematics, and I am studying towards a Bachelor of Computer Science at BITS Pilani.",
+    "I am a Data Engineer and analytics professional with a multidisciplinary background in Economics, Econometrics, Business Intelligence and Computer Science. My work sits at the intersection of data engineering and analytics: building dependable data pipelines, shaping data into useful models, and delivering reporting solutions that support better decisions. I began my career in aviation analytics at Air Traffic and Navigation Services, applying econometric forecasting, statistical analysis and KPI monitoring to operational planning and aviation safety. I then moved into enterprise Data and Analytics leadership at Wits Health Consortium (Ezintsha Research Centre), working across finance, clinical research, operations and reporting. In October 2026, I moved into my current Data Engineer role at Altron HealthTech, focusing on data integration, ETL/ELT development, data platforms and data quality across healthcare systems. My academic qualifications include a Bachelor of Computer Science from BITS, India; a Bachelor of Economic Science (Honours); and a Bachelor of Science in Economics, Computational and Applied Mathematics from the University of the Witwatersrand.",
   email: "bonganilazarus4@gmail.com",
   phone: "+27 72 175 1256",
   location: "Johannesburg, South Africa",
@@ -68,10 +66,12 @@ const experience = [
     organisation: "Altron HealthTech",
     period: "October 2026 – Present",
     details: [
-      "Design, build and maintain scalable ETL/ELT pipelines on Databricks and Azure, integrating data from multiple healthcare systems and sources.",
-      "Develop and optimise data models, warehouses and repositories for analytics, reporting and downstream applications.",
-      "Implement data quality, validation and monitoring processes, and automate ingestion and transformation workflows using Airflow, SQL, Python and cloud services.",
-      "Collaborate with product, analytics and engineering teams while applying data governance, security and version-control practices.",
+      "Design, build and maintain scalable ETL/ELT data pipelines on Databricks and Azure, integrating data from multiple healthcare systems and sources.",
+      "Develop and optimise data models, warehouses and repositories supporting analytics, reporting and downstream applications.",
+      "Implement data quality, validation and monitoring processes to ensure data integrity, consistency and reliability.",
+      "Automate and orchestrate data ingestion and transformation workflows using Apache Airflow, SQL, Python and cloud-based data services.",
+      "Collaborate with product, analytics and engineering teams to translate business requirements into robust data solutions.",
+      "Apply data governance, security and version-control best practices across data engineering workflows.",
     ],
   },
   {
@@ -79,11 +79,19 @@ const experience = [
     organisation: "Wits Health Consortium – Ezintsha Research Centre",
     period: "September 2023 – September 2026",
     details: [
-      "Designed enterprise Power BI dashboards, semantic models and self-service analytics for financial, operational and research KPIs.",
-      "Developed costing frameworks and data models supporting budgeting, forecasting and financial governance.",
-      "Built data pipelines integrating financial systems, clinical research platforms, APIs and databases.",
-      "Automated ingestion, transformation and reporting workflows using SQL, Python, Power Query and Power Automate.",
-      "Led cross-functional data initiatives, strengthened data governance and metadata practices, and mentored team members.",
+      "Designed and maintained enterprise Power BI dashboards and self-service analytics to monitor financial, operational and research KPIs.",
+      "Developed scalable data models, semantic layers and costing frameworks supporting budgeting, forecasting and financial governance.",
+      "Built and optimised ETL/ELT pipelines integrating financial systems, clinical research platforms, APIs and databases.",
+      "Implemented data quality, validation, profiling and governance processes to improve integrity and reporting accuracy.",
+      "Automated recurring ingestion, transformation and reporting workflows using SQL, Python, Power Query and Power Automate, significantly reducing manual effort.",
+      "Designed and maintained centralised data repositories and reporting datasets for BI and operational reporting.",
+      "Applied statistical analysis, predictive modelling and machine learning to identify trends and forecast outcomes.",
+      "Translated complex data into actionable insights and executive-level recommendations for senior leadership.",
+      "Led cross-functional data initiatives with Finance, Operations, Research and IT teams to improve data accessibility and processes.",
+      "Established data governance standards, metadata management practices and reporting frameworks to raise organisational data maturity.",
+      "Evaluated and implemented cloud-based data and analytics technologies to improve scalability and performance.",
+      "Managed delivery of analytics projects aligned with organisational objectives and measurable outcomes.",
+      "Mentored team members on data analytics, data engineering, visualisation and data management best practices.",
     ],
   },
   {
@@ -100,8 +108,9 @@ const experience = [
     period: "",
     details: [
       "Analysed aviation safety datasets to support risk analysis and operational planning.",
-      "Built econometric forecasting models to analyse air traffic demand and trends.",
-      "Produced monitoring and evaluation reports and developed KPI monitoring frameworks.",
+      "Built econometric forecasting models analysing air traffic demand and trends.",
+      "Produced monitoring and evaluation reports for executive leadership and operational units.",
+      "Developed KPI monitoring frameworks aligned with international aviation safety guidelines.",
     ],
   },
 ];
@@ -131,19 +140,19 @@ const expertise = [
   },
   {
     category: "Cloud & Data Platforms",
-    tools: "Microsoft Azure, AWS, Databricks, Microsoft Fabric",
+    tools: "Microsoft Azure Storage, Azure SQL Database, Azure Data Factory, Azure Synapse Analytics, Azure Active Directory; AWS S3, Glue, Redshift and Athena; Databricks; Microsoft Fabric",
   },
   {
     category: "Business Intelligence",
-    tools: "Power BI, DAX, Power Query, Semantic Models, Dataflows",
+    tools: "Power BI Desktop and Service, DAX, Power Query, Semantic Models, Dataflows",
   },
   {
     category: "Data Integration & Automation",
-    tools: "Azure Data Factory, Power Automate, APIs",
+    tools: "Apache Airflow, Azure Data Factory, Power Automate, Microsoft Power Platform",
   },
   {
     category: "Data & Productivity Tools",
-    tools: "SQL Server, Excel, Azure DevOps, Microsoft 365, Teams, SharePoint",
+    tools: "Microsoft SQL Server, Excel (Power Query, Power Pivot, PivotTables), Copilot for Microsoft 365 / Power BI, Teams, SharePoint, Azure DevOps (Version Control)",
   },
 ];
 
@@ -384,14 +393,14 @@ export default function PortfolioCvWebsite() {
       case "Projects":
         return (
           <div>
-            <SectionLabel>Selected Work</SectionLabel>
+            <SectionLabel>Professional Capabilities</SectionLabel>
             <div className="mb-10 flex items-end justify-between gap-6">
               <div>
                 <h2 className="text-4xl font-bold tracking-[-0.03em] text-slate-950 md:text-5xl">
-                  Data solutions and capabilities.
+                  Data engineering and analytics capabilities.
                 </h2>
                 <p className="mt-4 max-w-2xl text-lg leading-8 text-slate-700">
-                  Examples of the data engineering, analytics and modelling work reflected in my professional experience.
+                  Core areas of work drawn from my professional experience across healthcare, finance, operations and research.
                 </p>
               </div>
             </div>
